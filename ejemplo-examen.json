@@ -1,0 +1,65 @@
+{
+  "title": "Examen de Ejemplo - Fundamentos de Programación",
+  "description": "Este es un examen de ejemplo para probar el sistema. Contiene preguntas sobre conceptos básicos de programación.",
+  "sections": {
+    "test": {
+      "questions": [
+        {
+          "question": "¿Qué significa HTML?",
+          "options": [
+            "HyperText Markup Language",
+            "High Tech Modern Language",
+            "Home Tool Markup Language",
+            "Hyperlinks and Text Markup Language"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "question": "¿Cuál es el resultado de 5 + '5' en JavaScript?",
+          "options": [
+            "10",
+            "55",
+            "Error",
+            "undefined"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "¿Qué estructura de datos usa LIFO (Last In, First Out)?",
+          "options": [
+            "Cola (Queue)",
+            "Lista (List)",
+            "Pila (Stack)",
+            "Árbol (Tree)"
+          ],
+          "correctAnswer": 2
+        }
+      ]
+    },
+    "theory": {
+      "questions": [
+        {
+          "question": "Explica qué es una variable en programación y para qué se utiliza.",
+          "modelAnswer": "Una variable es un espacio en memoria que almacena un valor que puede cambiar durante la ejecución del programa. Se utiliza para guardar datos temporales, realizar cálculos y manipular información."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre un lenguaje compilado y uno interpretado?",
+          "modelAnswer": "Un lenguaje compilado traduce todo el código a lenguaje máquina antes de ejecutarse (ej: C, C++), mientras que un lenguaje interpretado ejecuta el código línea por línea en tiempo real (ej: Python, JavaScript)."
+        }
+      ]
+    },
+    "cases": {
+      "context": "Una empresa de desarrollo de software necesita crear una aplicación web para gestionar inventarios. El sistema debe permitir agregar, editar y eliminar productos, además de generar reportes de stock.",
+      "questions": [
+        {
+          "question": "¿Qué tipo de base de datos recomendarías para este proyecto y por qué?",
+          "modelAnswer": "Recomendaría una base de datos relacional como PostgreSQL o MySQL, porque los inventarios requieren relaciones estructuradas entre productos, categorías y transacciones, además de mantener la integridad de los datos mediante claves foráneas."
+        },
+        {
+          "question": "¿Qué patrón de arquitectura sería más apropiado para desarrollar esta aplicación web?",
+          "modelAnswer": "El patrón MVC (Modelo-Vista-Controlador) sería apropiado porque permite separar la lógica de negocio (Modelo), la interfaz de usuario (Vista) y el flujo de control (Controlador), facilitando el mantenimiento y escalabilidad del sistema."
+        }
+      ]
+    }
+  }
+}

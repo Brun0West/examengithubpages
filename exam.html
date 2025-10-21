@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realizar Examen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="exam-title">Cargando examen...</h1>
+            <div class="timer" id="timer">
+                <span class="timer-icon">⏱️</span>
+                <span id="time-display">00:00:00</span>
+            </div>
+        </header>
+
+        <div class="exam-info">
+            <p id="exam-description"></p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <p class="progress-text">Progreso: <span id="progress-text">0%</span></p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-button active" data-section="test">Tipo Test (10 puntos)</button>
+            <button class="tab-button" data-section="theory">Teoría (5 puntos)</button>
+            <button class="tab-button" data-section="cases">Casos (5 puntos)</button>
+        </div>
+
+        <main id="exam-content">
+            <!-- Sección 1: Preguntas Tipo Test -->
+            <section class="exam-section active" id="test-section">
+                <h2>SECCIÓN 1: Preguntas Tipo Test</h2>
+                <div id="test-questions"></div>
+            </section>
+
+            <!-- Sección 2: Preguntas de Teoría -->
+            <section class="exam-section" id="theory-section">
+                <h2>SECCIÓN 2: Preguntas de Respuesta Escrita sobre Teoría</h2>
+                <div id="theory-questions"></div>
+            </section>
+
+            <!-- Sección 3: Casos de Estudio -->
+            <section class="exam-section" id="cases-section">
+                <h2>SECCIÓN 3: Preguntas de Caso de Estudio</h2>
+                <div id="case-context"></div>
+                <div id="case-questions"></div>
+            </section>
+        </main>
+
+        <div class="action-buttons">
+            <button class="btn btn-danger" id="exit-exam">← Salir</button>
+            <button class="btn btn-secondary" id="save-draft">💾 Guardar Borrador</button>
+            <button class="btn btn-danger" id="clear-draft">🗑️ Borrar Borrador</button>
+            <button class="btn btn-primary" id="submit-exam">✓ Enviar Examen</button>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title"></h2>
+            <p id="modal-message"></p>
+            <div class="modal-buttons">
+                <button class="btn btn-secondary" id="modal-cancel">Cancelar</button>
+                <button class="btn btn-primary" id="modal-confirm">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="results-modal" class="modal">
+        <div class="modal-content results-content">
+            <h2>📊 Resultados del Examen</h2>
+            <div id="results-summary"></div>
+            <div id="results-details"></div>
+            <div class="modal-buttons">
+                <button class="btn btn-secondary" id="back-to-menu">← Volver al Menú</button>
+                <button class="btn btn-primary" id="close-results">Ver Respuestas</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="exam-app.js"></script>
+</body>
+</html>

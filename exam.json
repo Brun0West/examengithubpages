@@ -1,0 +1,159 @@
+{
+  "title": "Examen de Fundamentos de Inteligencia de Negocios y Arquitectura de Datos",
+  "description": "Evaluación basada en los conceptos de BI, sus estilos de análisis, arquitectura y el contexto del Big Data, según las fuentes proporcionadas.",
+  "sections": {
+    "test": {
+      "questions": [
+        {
+          "question": "Según el Data Warehouse Institute, la Inteligencia de Negocios (BI) es la combinación de tecnología, herramientas y procesos que permiten transformar datos almacenados en información, esta información en conocimiento y este conocimiento dirigido a:",
+          "options": [
+            "El desarrollo de aplicaciones transaccionales (OLTP).",
+            "Un plan o una estrategia de negocio de una empresa.",
+            "Sistemas inteligentes que simulan la labor humana (AI).",
+            "La compilación de 175 Zettabytes de datos."
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "¿Cuál es la cifra proyectada por International Data Corporation (IDC) para la cantidad total de datos en el mundo para el año 2025?",
+          "options": [
+            "44 Zettabytes.",
+            "1,000 Exabytes.",
+            "175 Zettabytes.",
+            "1,000,000 de Petabytes."
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "question": "Dentro de los Cinco Estilos de BI, ¿cuál habilita un verdadero análisis de investigación de los datos empresariales, incluso llegando al nivel de transacción, permitiendo la ejecución de reportes parametrizados?",
+          "options": [
+            "Reporteo Corporativo o Empresarial.",
+            "Entrega de Información y Alertas.",
+            "Análisis de Cubos (OLAP).",
+            "Análisis y Consultas Ad Hoc."
+          ],
+          "correctAnswer": 3
+        },
+        {
+          "question": "Una de las problemáticas (padecimientos) que enfrentan las empresas que carecen de una solución de BI integrada es la 'Fragmentación', la cual conduce a:",
+          "options": [
+            "La necesidad de utilizar herramientas de minería de datos.",
+            "El uso de bases de datos no estructuradas.",
+            "Diferentes versiones de la verdad.",
+            "Un alto nivel de agilidad en los procesos."
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "question": "Respecto a las bases de datos requeridas, la Inteligencia de Negocios (BI) requiere datos empresariales estructurados e integrados. En contraste, la Inteligencia Artificial (AI):",
+          "options": [
+            "Solo utiliza datos estructurados.",
+            "No necesita grandes volúmenes de datos.",
+            "Utiliza bases de datos estructuradas, no estructuradas o semi-estructuradas.",
+            "Se enfoca únicamente en el análisis de datos históricos de la empresa."
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "question": "Según los 'Cinco Estilos de BI', el 'Reporteo Corporativo o Empresarial' se utiliza principalmente para generar:",
+          "options": [
+            "Modelos estadísticos avanzados para proyecciones.",
+            "Reportes estáticos con alto grado de control visual, destinados a amplia distribución.",
+            "Análisis interactivo sobre un subconjunto delimitado de datos.",
+            "Consultas al nivel de transacción a través de reportes parametrizados."
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "En la Arquitectura de Inteligencia de Negocios, el paso de 'Extracción, Transformación y Carga (ETL)' incluye un proceso conocido como 'mapping'. ¿Qué define este proceso?",
+          "options": [
+            "El motor de BI que administra las consultas y cálculos.",
+            "Qué campos se van a utilizar, si necesitan modificación o transformación, y dónde ubicarlos.",
+            "La interfaz de acceso a usuarios (Dashboard).",
+            "El repositorio de datos representados visualmente en modelos multidimensionales."
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "El estilo de BI denominado 'Entrega de información y alertas' permite la distribución de informes o mensajes de manera proactiva. ¿Qué puede disparar esta distribución, según las fuentes?",
+          "options": [
+            "Únicamente los itinerarios calendarizados.",
+            "Que una métrica caiga por debajo de un límite preestablecido (acontecimientos).",
+            "Las solicitudes puntuales (Answers) de los directivos.",
+            "La consolidación de todos los datos en el Data Warehouse."
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "En la jerarquía de una empresa, la información utilizada en los niveles operacionales (Bajo) se caracteriza por ser:",
+          "options": [
+            "Información externa.",
+            "Información interna detallada, altamente definida.",
+            "Información interna resumida, no predecible.",
+            "Información dirigida a la toma de decisiones estratégicas."
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "question": "Uno de los beneficios de implementar una solución de BI es la generación de Indicadores de Gestión. ¿Cuáles son las tres capacidades funcionales que permiten estos indicadores?",
+          "options": [
+            "Extracción, Transformación y Carga.",
+            "Volumen, Velocidad y Variedad.",
+            "Monitoreo, Análisis y Administración.",
+            "Integración, Modelado y Visualización."
+          ],
+          "correctAnswer": 2
+        }
+      ]
+    },
+    "theory": {
+      "questions": [
+        {
+          "question": "¿Cuál es el objetivo principal de la Inteligencia de Negocios (BI) y cómo logra este objetivo, según la definición del Instituto de Data Warehouse?",
+          "modelAnswer": "El objetivo principal de la BI es transformar los datos almacenados en información, esta información en conocimiento, y este conocimiento dirigirlo a un plan o estrategia comercial para la toma de decisiones. Esto le permite a la empresa optimizar la utilización de recursos y monitorear el cumplimiento de sus objetivos [1, 2]."
+        },
+        {
+          "question": "Describa la diferencia de enfoque fundamental entre la Inteligencia Artificial (AI) y la Inteligencia de Negocios (BI).",
+          "modelAnswer": "La AI se enfoca en la creación de sistemas y algoritmos que pueden realizar tareas que normalmente requerirían inteligencia humana, utilizando técnicas como el aprendizaje automático para pronosticar el futuro. En contraste, el BI se centra en el análisis de datos empresariales, producidos en el presente o históricos, utilizando herramientas para recopilar, organizar, analizar y visualizar datos para tomar decisiones estratégicas o corporativas y mejorar la eficiencia de las operaciones [3-5]."
+        },
+        {
+          "question": "En el contexto de la Arquitectura de BI, explique la función del 'Motor de BI' (Oracle BI Server) dentro del flujo de datos entre el Repositorio y la Interfase de acceso a usuarios.",
+          "modelAnswer": "El Motor de BI es el componente que se encuentra entre el repositorio de datos y la interfase de acceso al usuario. Su función es habilitar componentes, administrar consultas, monitorear procesos, y realizar cálculos y métricas. Este motor permite que la interfase de acceso a usuarios (como dashboards) interactúe y represente gráficamente los resultados de las consultas y los indicadores de gestión [6, 7]."
+        },
+        {
+          "question": "Mencione dos beneficios clave que una solución de Inteligencia de Negocios le permite a una empresa en relación con sus clientes, según las fuentes.",
+          "modelAnswer": "Una solución de BI permite: 1) **Entender mejor los clientes**, transformando la información en conocimiento dirigido a una gestión comercial [8]. 2) **Identificar patrones de compra y/o comportamiento** de los clientes [8]. 3) **Anticipar nuevas oportunidades**, realizar ventas cruzadas y ventas incrementales [8]."
+        },
+        {
+          "question": "Explique el concepto de 'Inteligencia de Negocios Moderna' y cómo se diferencia de la BI tradicional.",
+          "modelAnswer": "La Inteligencia de Negocios Moderna se dice que existe cuando se tiene una visión integral de los datos de la organización y estos se utilizan para impulsar el cambio, eliminar ineficiencias y adaptarse rápidamente a los cambios del mercado o del suministro. Combina el Análisis de Negocio, la Minería de Datos, la Visualización de Datos, las herramientas e infraestructura de datos y las buenas prácticas recomendadas para ayudar a las organizaciones a tomar decisiones más basadas en los datos [9]."
+        }
+      ]
+    },
+    "cases": {
+      "context": "Una gran cadena de supermercados implementó una solución de Business Intelligence para mejorar sus estrategias de venta y gestión de inventario. El equipo de BI identificó los 'Cinco Estilos de BI' (Reporteo Corporativo, Análisis de Cubos, Consultas Ad Hoc, Análisis Estadístico y Alertas) como fundamentales para los distintos niveles de la empresa.",
+      "questions": [
+        {
+          "question": "La empresa desea utilizar la BI para predecir los gustos de sus clientes, respondiendo a preguntas como '¿Qué compran?' y '¿Cuándo compran?'. ¿Cuál de los 5 estilos de BI está utilizando la empresa cuando descubre que la alta demanda de venta de Pañales está relacionada al consumo de Cerveza o Vinos?",
+          "modelAnswer": "La empresa está utilizando el estilo de **Análisis Estadístico y Minería de Datos** [10, 11]. Este estilo emplea herramientas matemáticas y estadísticas para encontrar correlaciones y tendencias sutiles [12]."
+        },
+        {
+          "question": "El Gerente de una tienda recibe semanalmente un informe estandarizado sobre el desempeño de ventas. Al notar una caída significativa en una categoría de productos, hace clic en el informe para llegar a un mayor nivel de profundidad (drill down). ¿Cuál es el estilo de BI inicial que le proporciona este informe estandarizado y de amplia distribución?",
+          "modelAnswer": "El estilo de BI utilizado para distribuir informes financieros u operacionales estandarizados a todos los involucrados es el **Reporteo Corporativo o Empresarial** [13, 14]. El informe que recibe es parte de este estilo [15]."
+        },
+        {
+          "question": "Después de identificar la caída en las ventas, el Gerente de la tienda utiliza una herramienta que le permite comparar fácilmente los resultados de su tienda contra otras tiendas y años anteriores. Esta herramienta proporciona un ambiente sencillo y seguro para que un usuario principiante de BI descubra la raíz del problema sobre un subconjunto de datos pre-construidos. ¿Qué estilo de BI está empleando el Gerente?",
+          "modelAnswer": "El Gerente está utilizando el **Análisis de Cubos** (OLAP) [13, 16]. Este estilo es ideal para el análisis básico y predefinido sobre un rango delimitado de datos y permite comparaciones fáciles [16, 17]."
+        },
+        {
+          "question": "Si el departamento de Compras, al recibir la alerta de la caída de ventas, requiere investigar a fondo en la base de datos empresarial hasta el nivel de transacción, ejecutando un reporte que requiere que el usuario defina qué información incluir respondiendo a varias preguntas (parametrizado). ¿Qué estilo de BI utiliza el Comprador para este análisis de investigación profundo?",
+          "modelAnswer": "El Comprador utiliza el estilo de **Análisis y Consultas Ad Hoc** [10]. Este estilo habilita un verdadero análisis de investigación de los datos empresariales, incluso llegando al nivel de transacción, a través de reportes parametrizados [18, 19]."
+        },
+        {
+          "question": "La empresa desea que el sistema notifique automáticamente a los gerentes de inventario y compras cuando el nivel de inventario de un producto clave caiga por debajo de cierto umbral. ¿Qué estilo de BI es responsable de proveer esta notificación proactiva basada en acontecimientos?",
+          "modelAnswer": "El estilo de BI responsable de enviar reportes o alarmas de manera proactiva, disparadas por eventos (como una métrica cayendo por debajo de un límite preestablecido), es la **Entrega de Información y Alertas** [10, 20]."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Exámenes - Menú Principal</title>
+    <link rel="stylesheet" href="menu-styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <div class="menu-container">
+        <h1 class="game-title">🎓 SISTEMA DE EXÁMENES</h1>
+        <p class="subtitle">Selecciona una opción para comenzar</p>
+
+        <!-- Menú Principal -->
+        <div id="main-menu" class="menu active">
+            <button class="menu-btn" data-action="create">
+                <span class="icon">📝</span>
+                <span class="text">CREAR EXAMEN</span>
+            </button>
+            <button class="menu-btn" data-action="resume">
+                <span class="icon">📚</span>
+                <span class="text">RETOMAR EXAMEN</span>
+            </button>
+            <button class="menu-btn" data-action="delete">
+                <span class="icon">🗑️</span>
+                <span class="text">BORRAR EXAMEN</span>
+            </button>
+        </div>
+
+        <!-- Pantalla: Crear Examen -->
+        <div id="create-screen" class="screen">
+            <h2>📝 Crear Nuevo Examen</h2>
+            <p class="instruction">Pega el JSON del examen en el área de texto:</p>
+            <textarea id="json-input" placeholder='{"title": "Mi Examen", "description": "...", "sections": {...}}'></textarea>
+            <div class="char-count">
+                <span id="json-char-count">0</span> caracteres
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" data-action="back">← Volver</button>
+                <button class="btn btn-primary" data-action="validate">Validar y Guardar</button>
+            </div>
+        </div>
+
+        <!-- Pantalla: Retomar Examen -->
+        <div id="resume-screen" class="screen">
+            <h2>📚 Retomar Examen</h2>
+            <p class="instruction">Selecciona un examen guardado:</p>
+            <div id="exam-list" class="exam-list">
+                <!-- Se llenará dinámicamente -->
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" data-action="back">← Volver</button>
+            </div>
+        </div>
+
+        <!-- Pantalla: Borrar Examen -->
+        <div id="delete-screen" class="screen">
+            <h2>🗑️ Borrar Examen</h2>
+            <p class="instruction">Selecciona un examen para eliminar:</p>
+            <div id="delete-exam-list" class="exam-list">
+                <!-- Se llenará dinámicamente -->
+            </div>
+            <div class="button-group">
+                <button class="btn btn-secondary" data-action="back">← Volver</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Confirmación -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title"></h2>
+            <p id="modal-message"></p>
+            <div class="modal-buttons">
+                <button class="btn btn-secondary" id="modal-cancel">Cancelar</button>
+                <button class="btn btn-primary" id="modal-confirm">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificación -->
+    <div id="notification" class="notification"></div>
+
+    <script src="menu.js"></script>
+</body>
+</html>
